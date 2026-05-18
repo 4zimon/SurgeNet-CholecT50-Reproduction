@@ -1,0 +1,11 @@
+{
+  "name": "cholect50-official-crossval",
+  "source": "CAMMA Rendezvous PyTorch dataloader split_selector('cholect50-crossval')",
+  "folds": {
+    "1": ["VID79", "VID02", "VID51", "VID06", "VID25", "VID14", "VID66", "VID23", "VID50", "VID111"],
+    "2": ["VID80", "VID32", "VID05", "VID15", "VID40", "VID47", "VID26", "VID48", "VID70", "VID96"],
+    "3": ["VID31", "VID57", "VID36", "VID18", "VID52", "VID68", "VID10", "VID08", "VID73", "VID103"],
+    "4": ["VID42", "VID29", "VID60", "VID27", "VID65", "VID75", "VID22", "VID49", "VID12", "VID110"],
+    "5": ["VID78", "VID43", "VID62", "VID35", "VID74", "VID01", "VID56", "VID04", "VID13", "VID92"]
+  }
+}
